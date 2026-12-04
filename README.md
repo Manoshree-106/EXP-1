@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |MANSHREE N  | **Reg. No.:** | 212225040228 |
+| **Name:** |MANOSHREE N  | **Reg. No.:** | 212225040228 |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** |B.E CSE |
 
